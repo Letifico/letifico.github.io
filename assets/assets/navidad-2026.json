@@ -1,0 +1,566 @@
+{
+  "meta": {
+    "nombre": "Navidad en La Granja · Programación de Navidad 2026-2027",
+    "organiza": "Ayuntamiento del Real Sitio de San Ildefonso",
+    "actualizado": "2026-12-07"
+  },
+  "categorias": [
+    {
+      "id": "musica",
+      "label": "Música",
+      "color": "#4A7FD4"
+    },
+    {
+      "id": "teatro",
+      "label": "Teatro",
+      "color": "#B03A7A"
+    },
+    {
+      "id": "infantil",
+      "label": "Infantil",
+      "color": "#E0679A"
+    },
+    {
+      "id": "tradicion",
+      "label": "Tradición y mercadillos",
+      "color": "#8A6D3B"
+    },
+    {
+      "id": "verbena",
+      "label": "Fiesta y DJ",
+      "color": "#16A085"
+    },
+    {
+      "id": "cultura",
+      "label": "Cultura y cine",
+      "color": "#7B61C9"
+    },
+    {
+      "id": "deporte",
+      "label": "Deporte",
+      "color": "#2E9E6B"
+    },
+    {
+      "id": "gastronomico",
+      "label": "Gastronomía",
+      "color": "#D9822B"
+    },
+    {
+      "id": "municipio",
+      "label": "Municipio",
+      "color": "#E3B23C"
+    }
+  ],
+  "lugares": [
+    {
+      "id": "plaza-dolores",
+      "nombre": "Plaza de los Dolores",
+      "lat": 40.900571,
+      "lng": -4.005512
+    },
+    {
+      "id": "carpa",
+      "nombre": "Carpa · Plaza de los Dolores",
+      "lat": 40.900571,
+      "lng": -4.005512
+    },
+    {
+      "id": "ayuntamiento",
+      "nombre": "Ayuntamiento (salón de actos)",
+      "lat": 40.900733,
+      "lng": -4.005246
+    },
+    {
+      "id": "real-fabrica",
+      "nombre": "Real Fábrica de Cristales · aula magna",
+      "lat": 40.903916,
+      "lng": -4.006827
+    },
+    {
+      "id": "la-bola",
+      "nombre": "La Bola",
+      "lat": 40.901206,
+      "lng": -4.003316
+    },
+    {
+      "id": "tizo",
+      "nombre": "El Tizo (Valsaín)",
+      "lat": 40.877877,
+      "lng": -4.029487
+    },
+    {
+      "id": "ceneam",
+      "nombre": "CENEAM (Valsaín)",
+      "lat": 40.871907,
+      "lng": -4.01885
+    },
+    {
+      "id": "poli-esquiadores",
+      "nombre": "Polideportivo Los Esquiadores (Valsaín)",
+      "lat": 40.876008,
+      "lng": -4.022045
+    },
+    {
+      "id": "canonigos",
+      "nombre": "Teatro Canónigos"
+    },
+    {
+      "id": "casa-cultura",
+      "nombre": "Casa de la Cultura (Pl. Matadero, 3)"
+    },
+    {
+      "id": "ceip-pradera",
+      "nombre": "CEIP La Pradera"
+    },
+    {
+      "id": "ceip-agapito",
+      "nombre": "CEIP Agapito Marazuela"
+    },
+    {
+      "id": "poli-san-luis",
+      "nombre": "Polideportivo San Luis"
+    },
+    {
+      "id": "la-farm",
+      "nombre": "La Farm Studio (C/ Baños, 6)"
+    }
+  ],
+  "anuncios": [
+    {
+      "titulo": "Programación oficial del Ayuntamiento",
+      "texto": "Actos de la programación de Navidad del Real Sitio de San Ildefonso, del 4 de diciembre al 8 de enero. Los horarios pueden cambiar: consulta los avisos del Ayuntamiento."
+    }
+  ],
+  "actos": [
+    {
+      "id": "nav-2026-12-05-mercadillo-aguedas",
+      "fecha": "2026-12-05",
+      "hora": "11:00",
+      "titulo": "Mercadillo de Navidad · Asociación de Santa Águeda",
+      "categoria": "tradicion",
+      "lugar_id": "plaza-dolores",
+      "cartel": "assets/cartel-mercadillo-aguedas-2026.jpg",
+      "descripcion": "De 11:00 a 14:30.\n\nMercadillo navideño organizado por la Asociación de Santa Águeda del Real Sitio (las Aguederas de La Granja).\n\nCon la participación de AMES, Cáritas, AME, Colonias Felinas de Segovia, Gilda's Chic y otros colaboradores."
+    },
+    {
+      "id": "nav-2026-12-05-el-cartero-real-crispin-d-olot",
+      "fecha": "2026-12-05",
+      "titulo": "El Cartero Real · Crispín d'Olot",
+      "categoria": "teatro",
+      "hora": "17:00",
+      "descripcion": "Navidad, magia y cantacuentos.\n\nVenta de entradas en la Casa de la Cultura, la Oficina de Turismo, las Piscinas Municipales y en taquilla el mismo día.",
+      "lugar_id": "canonigos",
+      "entrada": true
+    },
+    {
+      "id": "nav-2026-12-06-mercadillo-aguedas",
+      "fecha": "2026-12-06",
+      "hora": "11:00",
+      "titulo": "Mercadillo de Navidad · Asociación de Santa Águeda",
+      "categoria": "tradicion",
+      "lugar_id": "plaza-dolores",
+      "cartel": "assets/cartel-mercadillo-aguedas-2026.jpg",
+      "descripcion": "De 11:00 a 14:30.\n\nMercadillo navideño organizado por la Asociación de Santa Águeda del Real Sitio (las Aguederas de La Granja).\n\nCon la participación de AMES, Cáritas, AME, Colonias Felinas de Segovia, Gilda's Chic y otros colaboradores."
+    },
+    {
+      "id": "nav-2026-12-06-matines-musicales-fkg",
+      "fecha": "2026-12-06",
+      "titulo": "Matinés musicales · «Destellos de invierno»",
+      "categoria": "musica",
+      "hora": "12:30",
+      "lugar_id": "canonigos",
+      "cartel": "assets/cartel-matines-2026.jpg",
+      "descripcion": "Fundación Katarina Gurska.\n\nGrandes maestros e intérpretes emergentes: Johanna Höner, Julio Garay y Péter Dénes Gerecze (piano).\n\nProgramas: fundacion.katarinagurska.com"
+    },
+    {
+      "id": "nav-2026-12-11-la-bola-decora-tu-tote-bag-navidena",
+      "fecha": "2026-12-11",
+      "titulo": "La Bola: decora tu tote bag navideña",
+      "categoria": "infantil",
+      "hora": "18:00",
+      "lugar_id": "la-bola"
+    },
+    {
+      "id": "nav-2026-12-12-taller-de-cocina-recetas-de-navidad",
+      "fecha": "2026-12-12",
+      "titulo": "Taller de cocina: recetas de Navidad",
+      "categoria": "infantil",
+      "hora": "17:00",
+      "descripcion": "En la ludoteca de La Granja (Casa de la Cultura).",
+      "lugar_id": "casa-cultura"
+    },
+    {
+      "id": "nav-2026-12-12-la-bola",
+      "fecha": "2026-12-12",
+      "titulo": "La Bola",
+      "categoria": "infantil",
+      "hora": "18:00",
+      "descripcion": "Actividad navideña en La Bola (el cartel no da más detalle).",
+      "lugar_id": "la-bola"
+    },
+    {
+      "id": "nav-2026-12-12-taller-de-bolas-de-navidad",
+      "fecha": "2026-12-12",
+      "titulo": "Taller de bolas de Navidad",
+      "categoria": "infantil",
+      "hora": "18:00",
+      "lugar_id": "ceip-pradera"
+    },
+    {
+      "id": "nav-2026-12-13-matines-musicales-fkg",
+      "fecha": "2026-12-13",
+      "titulo": "Matinés musicales · «Estampas cromáticas»",
+      "categoria": "musica",
+      "hora": "12:30",
+      "lugar_id": "canonigos",
+      "cartel": "assets/cartel-matines-2026.jpg",
+      "descripcion": "Fundación Katarina Gurska.\n\nEnsemble de Clarinetes CSKG, con dirección musical de Emilio Alonso y Javier Martínez.\n\nProgramas: fundacion.katarinagurska.com"
+    },
+    {
+      "id": "nav-2026-12-14-audiciones-de-guitarra",
+      "fecha": "2026-12-14",
+      "titulo": "Audiciones de guitarra",
+      "categoria": "musica",
+      "hora": "18:00",
+      "lugar_id": "casa-cultura"
+    },
+    {
+      "id": "nav-2026-12-16-audiciones-de-danza",
+      "fecha": "2026-12-16",
+      "titulo": "Audiciones de danza",
+      "categoria": "musica",
+      "hora": "18:00",
+      "lugar_id": "canonigos"
+    },
+    {
+      "id": "nav-2026-12-17-audiciones-de-banda-y-canto",
+      "fecha": "2026-12-17",
+      "titulo": "Audiciones de banda y canto",
+      "categoria": "musica",
+      "hora": "18:00",
+      "lugar_id": "casa-cultura"
+    },
+    {
+      "id": "nav-2026-12-17-festival-diversity-dance",
+      "fecha": "2026-12-17",
+      "titulo": "Festival Diversity Dance",
+      "categoria": "musica",
+      "hora": "19:30",
+      "lugar_id": "canonigos"
+    },
+    {
+      "id": "nav-2026-12-18-mercadillo-adisil",
+      "fecha": "2026-12-18",
+      "titulo": "Mercadillo ADISIL",
+      "categoria": "tradicion",
+      "hora": "10:00",
+      "descripcion": "De 10:00 a 14:00.",
+      "lugar_id": "casa-cultura"
+    },
+    {
+      "id": "nav-2026-12-18-audiciones-emmyd",
+      "fecha": "2026-12-18",
+      "titulo": "Audiciones EMMYD",
+      "categoria": "musica",
+      "hora": "18:00",
+      "descripcion": "Escuela Municipal de Música y Danza.",
+      "lugar_id": "canonigos"
+    },
+    {
+      "id": "nav-2026-12-18-concierto-de-navidad-coro-los-villancico",
+      "fecha": "2026-12-18",
+      "titulo": "Concierto de Navidad · Coro «Los Villancicos de La Granja»",
+      "categoria": "musica",
+      "hora": "19:00",
+      "descripcion": "En el aula magna de la Real Fábrica de Cristales.\n\nCon la inauguración de la XXV Exposición de Belenes y la entrega de premios del XIV Concurso Infantil de Belenes.\n\nInformación: Real Fábrica de Cristales · 921 010 700 · realfabricadecristales.es",
+      "lugar_id": "real-fabrica",
+      "destacado": true,
+      "cartel": "assets/cartel-concierto-navidad-2026.jpg"
+    },
+    {
+      "id": "nav-2026-12-19-audiciones-de-bateria-y-combos",
+      "fecha": "2026-12-19",
+      "titulo": "Audiciones de batería y combos",
+      "categoria": "musica",
+      "hora": "12:00",
+      "lugar_id": "casa-cultura"
+    },
+    {
+      "id": "nav-2026-12-19-cuentacuentos-viaje-a-la-navidad",
+      "fecha": "2026-12-19",
+      "titulo": "Cuentacuentos «Viaje a la Navidad»",
+      "categoria": "infantil",
+      "hora": "17:00",
+      "descripcion": "En las ludotecas de La Granja (Casa de la Cultura) y Valsaín.",
+      "lugar_id": "casa-cultura"
+    },
+    {
+      "id": "nav-2026-12-20-masamadre",
+      "fecha": "2026-12-20",
+      "titulo": "Masamadre",
+      "categoria": "gastronomico",
+      "hora": "12:00",
+      "lugar_id": "la-farm"
+    },
+    {
+      "id": "nav-2026-12-22-festival-del-ceip-la-pradera",
+      "fecha": "2026-12-22",
+      "titulo": "Festival del CEIP La Pradera",
+      "categoria": "infantil",
+      "hora": "10:30",
+      "lugar_id": "ceneam"
+    },
+    {
+      "id": "nav-2026-12-22-fiesta-de-navidad",
+      "fecha": "2026-12-22",
+      "titulo": "Fiesta de Navidad",
+      "categoria": "infantil",
+      "hora": "17:00",
+      "lugar_id": "ceip-agapito"
+    },
+    {
+      "id": "nav-2026-12-22-gala-del-deporte",
+      "fecha": "2026-12-22",
+      "titulo": "Gala del Deporte",
+      "categoria": "deporte",
+      "hora": "19:00",
+      "lugar_id": "canonigos"
+    },
+    {
+      "id": "nav-2026-12-23-ludoteca-concilia",
+      "fecha": "2026-12-23",
+      "hora": "09:00",
+      "titulo": "Ludoteca Concilia",
+      "categoria": "infantil",
+      "lugar_id": "casa-cultura",
+      "descripcion": "De 9:00 a 14:00.\n\nLudoteca para conciliar durante las vacaciones escolares (23, 28, 29 y 30 de diciembre y 4, 7 y 8 de enero)."
+    },
+    {
+      "id": "nav-2026-12-23-pasacalles-navideno-de-dulzaina-y-tambor",
+      "fecha": "2026-12-23",
+      "titulo": "Pasacalles navideño de dulzaina y tamboril",
+      "categoria": "tradicion",
+      "hora": "13:00",
+      "descripcion": "A cargo de la EMMYD (Escuela Municipal de Música y Danza)."
+    },
+    {
+      "id": "nav-2026-12-23-visita-de-papa-noel-y-sus-elfos",
+      "fecha": "2026-12-23",
+      "titulo": "Visita de Papá Noel y sus elfos",
+      "categoria": "infantil",
+      "hora": "18:00",
+      "lugar_id": "poli-esquiadores"
+    },
+    {
+      "id": "nav-2026-12-24-recibimiento-de-papa-noel",
+      "fecha": "2026-12-24",
+      "titulo": "Recibimiento de Papá Noel",
+      "categoria": "infantil",
+      "hora": "12:00",
+      "lugar_id": "casa-cultura"
+    },
+    {
+      "id": "nav-2026-12-26-la-navidad-que-llevamos-dentro",
+      "fecha": "2026-12-26",
+      "titulo": "La Navidad que llevamos dentro",
+      "categoria": "cultura",
+      "hora": "12:00",
+      "lugar_id": "casa-cultura"
+    },
+    {
+      "id": "nav-2026-12-26-concierto-de-vaya-tela",
+      "fecha": "2026-12-26",
+      "titulo": "Concierto de Vaya Tela",
+      "categoria": "musica",
+      "hora": "20:30",
+      "lugar_id": "carpa"
+    },
+    {
+      "id": "nav-2026-12-26-dj-picciolo",
+      "fecha": "2026-12-26",
+      "titulo": "DJ Picciolo",
+      "categoria": "verbena",
+      "hora": "22:30",
+      "lugar_id": "carpa"
+    },
+    {
+      "id": "nav-2026-12-27-hinchables",
+      "fecha": "2026-12-27",
+      "titulo": "Hinchables",
+      "categoria": "infantil",
+      "hora": "18:00",
+      "lugar_id": "poli-esquiadores"
+    },
+    {
+      "id": "nav-2026-12-27-teatro-la-senora-scrooge",
+      "fecha": "2026-12-27",
+      "titulo": "Otro cuento de Navidad: «La historia de la Sra. Scrooge»",
+      "categoria": "teatro",
+      "hora": "18:00",
+      "lugar_id": "canonigos",
+      "cartel": "assets/cartel-scrooge-2026.jpg",
+      "entrada": true,
+      "descripcion": "Con Ángela Almendáriz y Jorge Naranjo.\n\nEntrada: 7 €\n\nVenta de entradas: Casa de la Cultura (lunes a viernes de 9:00 a 14:00 y de 16:00 a 20:00), Oficina de Turismo, Piscinas Municipales y taquilla el mismo día."
+    },
+    {
+      "id": "nav-2026-12-28-ludoteca-concilia",
+      "fecha": "2026-12-28",
+      "hora": "09:00",
+      "titulo": "Ludoteca Concilia",
+      "categoria": "infantil",
+      "lugar_id": "casa-cultura",
+      "descripcion": "De 9:00 a 14:00.\n\nLudoteca para conciliar durante las vacaciones escolares (23, 28, 29 y 30 de diciembre y 4, 7 y 8 de enero)."
+    },
+    {
+      "id": "nav-2026-12-28-cine-solidario-ammes",
+      "fecha": "2026-12-28",
+      "titulo": "Cine solidario AMMES",
+      "categoria": "cultura",
+      "hora": "18:00",
+      "descripcion": "En el salón de actos del Ayuntamiento.",
+      "lugar_id": "ayuntamiento"
+    },
+    {
+      "id": "nav-2026-12-29-ludoteca-concilia",
+      "fecha": "2026-12-29",
+      "hora": "09:00",
+      "titulo": "Ludoteca Concilia",
+      "categoria": "infantil",
+      "lugar_id": "casa-cultura",
+      "descripcion": "De 9:00 a 14:00.\n\nLudoteca para conciliar durante las vacaciones escolares (23, 28, 29 y 30 de diciembre y 4, 7 y 8 de enero)."
+    },
+    {
+      "id": "nav-2026-12-29-cine-solidario-ammes",
+      "fecha": "2026-12-29",
+      "titulo": "Cine solidario AMMES",
+      "categoria": "cultura",
+      "hora": "18:00",
+      "descripcion": "En Valsaín.",
+      "lugar_id": "poli-esquiadores"
+    },
+    {
+      "id": "nav-2026-12-29-entrega-de-la-colecta-de-los-calendarios",
+      "fecha": "2026-12-29",
+      "titulo": "Entrega de la colecta de los Calendarios Solidarios · Flamencura",
+      "categoria": "municipio",
+      "hora": "19:30",
+      "lugar_id": "ayuntamiento"
+    },
+    {
+      "id": "nav-2026-12-30-ludoteca-concilia",
+      "fecha": "2026-12-30",
+      "hora": "09:00",
+      "titulo": "Ludoteca Concilia",
+      "categoria": "infantil",
+      "lugar_id": "casa-cultura",
+      "descripcion": "De 9:00 a 14:00.\n\nLudoteca para conciliar durante las vacaciones escolares (23, 28, 29 y 30 de diciembre y 4, 7 y 8 de enero)."
+    },
+    {
+      "id": "nav-2026-12-30-san-silvestre",
+      "fecha": "2026-12-30",
+      "titulo": "XXIX San Silvestre Popular",
+      "categoria": "deporte",
+      "hora": "19:00",
+      "lugar_id": "plaza-dolores",
+      "destacado": true,
+      "cartel": "assets/cartel-san-silvestre-2026.jpg",
+      "entrada": true,
+      "entrada_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8502",
+      "entrada_texto": "Inscribirme",
+      "descripcion": "Salida a las 19:00 en la Plaza de los Dolores.\n\nEntrega de dorsales desde las 17:00 en la misma plaza.\n\nInscripción: 4 €, solo online en YouEvent, a partir de la categoría benjamines. Regalo para las 250 primeras inscripciones.\n\nOrganiza el Ayuntamiento del Real Sitio, con la colaboración de Protección Civil, el Grupo de Montaña La Acebeda y otras entidades."
+    },
+    {
+      "id": "nav-2026-12-31-nochevieja-con-dj-picciolo",
+      "fecha": "2026-12-31",
+      "titulo": "Nochevieja con DJ Picciolo",
+      "categoria": "verbena",
+      "hora": "01:00",
+      "descripcion": "Ya en la madrugada del 1 de enero.",
+      "lugar_id": "carpa",
+      "destacado": true
+    },
+    {
+      "id": "nav-2026-12-31-charanga-chipiron",
+      "fecha": "2026-12-31",
+      "titulo": "Charanga Chipirón",
+      "categoria": "musica",
+      "hora": "13:00"
+    },
+    {
+      "id": "nav-2026-12-31-tardeo-en-el-tizo",
+      "fecha": "2026-12-31",
+      "titulo": "Tardeo en el Tizo",
+      "categoria": "verbena",
+      "hora": "18:00",
+      "lugar_id": "tizo"
+    },
+    {
+      "id": "nav-2027-01-02-carmen-foro-local",
+      "fecha": "2027-01-02",
+      "titulo": "«Carmen» · Foro Local",
+      "categoria": "teatro",
+      "hora": "19:00",
+      "lugar_id": "canonigos"
+    },
+    {
+      "id": "nav-2027-01-03-cine-solidario-ammes",
+      "fecha": "2027-01-03",
+      "titulo": "Cine solidario AMMES",
+      "categoria": "cultura",
+      "hora": "18:00",
+      "descripcion": "En el salón de actos del Ayuntamiento.",
+      "lugar_id": "ayuntamiento"
+    },
+    {
+      "id": "nav-2027-01-04-ludoteca-concilia",
+      "fecha": "2027-01-04",
+      "hora": "09:00",
+      "titulo": "Ludoteca Concilia",
+      "categoria": "infantil",
+      "lugar_id": "casa-cultura",
+      "descripcion": "De 9:00 a 14:00.\n\nLudoteca para conciliar durante las vacaciones escolares (23, 28, 29 y 30 de diciembre y 4, 7 y 8 de enero)."
+    },
+    {
+      "id": "nav-2027-01-04-hinchables",
+      "fecha": "2027-01-04",
+      "titulo": "Hinchables",
+      "categoria": "infantil",
+      "hora": "17:00",
+      "lugar_id": "poli-san-luis"
+    },
+    {
+      "id": "nav-2027-01-05-cabalgatas-de-reyes-en-la-granja-y-valsa",
+      "fecha": "2027-01-05",
+      "titulo": "Cabalgatas de Reyes en La Granja y Valsaín",
+      "categoria": "tradicion",
+      "hora": "18:00",
+      "destacado": true
+    },
+    {
+      "id": "nav-2027-01-05-tardeo-con-dj",
+      "fecha": "2027-01-05",
+      "titulo": "Tardeo con DJ",
+      "categoria": "verbena",
+      "hora": "19:00",
+      "lugar_id": "carpa"
+    },
+    {
+      "id": "nav-2027-01-07-ludoteca-concilia",
+      "fecha": "2027-01-07",
+      "hora": "09:00",
+      "titulo": "Ludoteca Concilia",
+      "categoria": "infantil",
+      "lugar_id": "casa-cultura",
+      "descripcion": "De 9:00 a 14:00.\n\nLudoteca para conciliar durante las vacaciones escolares (23, 28, 29 y 30 de diciembre y 4, 7 y 8 de enero)."
+    },
+    {
+      "id": "nav-2027-01-08-ludoteca-concilia",
+      "fecha": "2027-01-08",
+      "hora": "09:00",
+      "titulo": "Ludoteca Concilia",
+      "categoria": "infantil",
+      "lugar_id": "casa-cultura",
+      "descripcion": "De 9:00 a 14:00.\n\nLudoteca para conciliar durante las vacaciones escolares (23, 28, 29 y 30 de diciembre y 4, 7 y 8 de enero)."
+    }
+  ]
+}

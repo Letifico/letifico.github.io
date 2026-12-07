@@ -297,10 +297,15 @@
     {
       "id": "nav-2026-12-20-masamadre",
       "fecha": "2026-12-20",
-      "titulo": "Masamadre",
+      "titulo": "Masamadre: vuelve para dar la bienvenida a la Navidad",
       "categoria": "gastronomico",
       "hora": "12:00",
-      "lugar_id": "la-farm"
+      "lugar_id": "la-farm",
+      "cartel": "assets/cartel-masamadre-2026.jpg",
+      "entrada": true,
+      "entrada_url": "https://entradium.com/es/events/masamadre-vuelve-para-dar-la-bienvenida-a-la-navidad",
+      "entrada_texto": "Comprar entradas",
+      "descripcion": "Universo Studio en La Farm Studio.\n\nEntrada: 10 €. Aforo limitado.\n\nAl terminar, vino español para los asistentes.\n\nEntradas a la venta en Entradium. Organiza La Farm Studio (lafarmstudio.es)."
     },
     {
       "id": "nav-2026-12-22-festival-del-ceip-la-pradera",

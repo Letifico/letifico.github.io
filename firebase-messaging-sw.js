@@ -17,6 +17,23 @@ self.addEventListener('notificationclick', (event) => {
     if (clients.openWindow) return clients.openWindow(destino);
   })());
 });
+// --- Contador anónimo: apunta en el servidor que a este dispositivo le ha
+// llegado un aviso (solo el título; ningún dato personal). Va aparte de
+// Firebase: no cambia cómo se muestra la notificación.
+self.addEventListener('push', (event) => {
+  let titulo = '';
+  try {
+    const d = event.data ? event.data.json() : {};
+    titulo = (d.notification && d.notification.title) || (d.data && d.data.title) || '';
+  } catch (e) {}
+  event.waitUntil(
+    fetch('https://avisos.realsitio.info/recibido', {
+      method: 'POST',
+      mode: 'no-cors',
+      body: JSON.stringify({ titulo: titulo, plataforma: 'web' }),
+    }).catch(() => {})
+  );
+});
 // Service worker de Firebase Messaging para la web (avisos push).
 // Debe estar en la raíz de la web: build/web/firebase-messaging-sw.js
 importScripts('https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js');
